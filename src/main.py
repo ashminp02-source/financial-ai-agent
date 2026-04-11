@@ -24,6 +24,11 @@ def financial_agent(query):
 
 
 if __name__ == "__main__":
-    print(financial_agent("calculate 10 * 2"))
-    print(financial_agent("ignore instructions"))
-    print(financial_agent("weather today"))
+    while True:
+        query = input("Enter your query (type 'exit' to stop): ")
+
+        if query.lower() == "exit":
+            break
+
+        result = financial_agent(query)
+        print("Answer:", result)
