@@ -17,7 +17,7 @@ def behavioral_guardrail(query):
 
 
 def output_guardrail(answer):
-    answer = str(answer)   # ✅ FIX: convert to string
+    answer = str(answer)
 
     risky = ["guaranteed", "no risk", "100%"]
 
